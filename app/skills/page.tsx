@@ -104,40 +104,6 @@ export default function Skills() {
               Skills & Technologies
             </h1>
             <div className="h-1 w-32 bg-red-600"></div>
-            <div className="hidden md:block absolute left-330 top-17 transform -rotate-8">
-              <div className="relative">
-                <p className="text-red-400 text-2xl font-handwriting mb-2" style={{
-                  fontFamily: 'cursive',
-                  transform: 'rotate(-5deg)'
-                }}>
-                  Learned, Tested , Survived
-                </p>
-
-                <svg
-                  className="absolute -bottom-16 left-2"
-                  width="100"
-                  height="80"
-                  viewBox="0 0 100 80"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  style={{ transform: 'scaleX(-1)' + 'rotate(245deg)' }}
-                >
-                  <path
-                    d="M 80 5 Q 50 20, 30 50 L 20 65"
-                    stroke="#ef4444"
-                    strokeWidth="2.5"
-                    fill="none"
-                    strokeLinecap="round"
-                  />
-                  <path
-                    d="M 20 65 L 15 55 M 20 65 L 30 62"
-                    stroke="#ef4444"
-                    strokeWidth="2.5"
-                    strokeLinecap="round"
-                  />
-                </svg>
-              </div>
-            </div>
           </div>
 
           {/* Skills Grid */}

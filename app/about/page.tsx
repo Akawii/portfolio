@@ -1,8 +1,6 @@
 'use client';
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
-
 export default function About() {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
 
@@ -64,76 +62,24 @@ export default function About() {
               About Me
             </h1>
             <div className="h-1 w-32 bg-red-600"></div>
-            
-            {/* "Yep that's me" annotation - only visible on larger screens */}
-            <div className="hidden md:block absolute left-140 top-30 transform -rotate-8">
-              <div className="relative">
-                {/* Handwritten text */}
-                <p className="text-red-400 text-2xl font-handwriting mb-2" style={{
-                  fontFamily: 'cursive',
-                  transform: 'rotate(-5deg)'
-                }}>
-                  Yep that's me
-                </p>
-                {/* Curved arrow pointing down-left */}
-                <svg 
-                  className="absolute -bottom-16 left-2" 
-                  width="100" 
-                  height="80" 
-                  viewBox="0 0 100 80"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  style={{ transform: 'scaleX(-1)' + 'rotate(245deg)' }}
-                >
-                  <path 
-                    d="M 80 5 Q 50 20, 30 50 L 20 65" 
-                    stroke="#ef4444" 
-                    strokeWidth="2.5" 
-                    fill="none"
-                    strokeLinecap="round"
-                  />
-                  {/* Arrow head */}
-                  <path 
-                    d="M 20 65 L 15 55 M 20 65 L 30 62" 
-                    stroke="#ef4444" 
-                    strokeWidth="2.5" 
-                    strokeLinecap="round"
-                  />
-                </svg>
-              </div>
-            </div>
           </div>
 
-          {/* Hero Section with Image */}
-          <div className="grid md:grid-cols-2 gap-12 mb-16">
-            {/* Image */}
-            <div className="relative">
-              <div className="relative aspect-square border-4 border-red-900/50 overflow-hidden">
-                <Image 
-                  src="/alastor.jpg" 
-                  alt="Angela Xavier"
-                  fill
-                  className="object-cover scale-125"
-                />
-                {/* Decorative corners */}
-                <div className="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2 border-red-500"></div>
-                <div className="absolute top-0 right-0 w-8 h-8 border-t-2 border-r-2 border-red-500"></div>
-                <div className="absolute bottom-0 left-0 w-8 h-8 border-b-2 border-l-2 border-red-500"></div>
-                <div className="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2 border-red-500"></div>
-              </div>
-            </div>
-
-            {/* Quick Info */}
-            <div className="flex flex-col justify-center space-y-6">
+          {/* Quick Info */}
+          <div className="grid md:grid-cols-3 gap-8 mb-16 border-y border-red-900/30 py-8">
+            <div>
               <div>
                 <h3 className="text-red-500 text-sm tracking-widest mb-2">LOCATION</h3>
                 <p className="text-2xl text-gray-300">Setúbal, Portugal</p>
               </div>
+            </div>
+            <div>
               <div>
                 <h3 className="text-red-500 text-sm tracking-widest mb-2">CURRENT ROLE</h3>
                 <p className="text-xl text-gray-300 font-bold">Software Engineer & Creator</p>
                 <p className="text-gray-500">Specializing in Creative Computing & AI</p>
               </div>
+            </div>
+            <div>
               <div>
                 <h3 className="text-red-500 text-sm tracking-widest mb-2">LANGUAGES</h3>
                 <p className="text-gray-300">Portuguese (Native)</p>

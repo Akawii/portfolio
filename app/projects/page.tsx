@@ -109,10 +109,11 @@ export default function Projects() {
     },
     {
       id: 'poptop-2024',
-      title: 'PopTop 2024',
+      title: 'PopTop Festival – Guest Speaker',
       year: '2024',
       location: 'PopTop Festival',
-      description: 'Appearance at PopTop 2024.',
+      description:
+        <>Invited speaker for <em>&quot;Code and Cosplay – When Technology Meets Art&quot;</em>, a talk exploring the intersection of computer engineering, creativity, and cosplay.</>,
       images: [
         '/projects/events/poptop/1.jpeg',
         '/projects/events/poptop/2.jpeg',
