@@ -76,7 +76,6 @@ export default function About() {
               <div>
                 <h3 className="text-red-500 text-sm tracking-widest mb-2">CURRENT ROLE</h3>
                 <p className="text-xl text-gray-300 font-bold">Professor</p>
-                <p className="text-gray-500">IADE - Creative University, Lisbon</p>
               </div>
             </div>
             <div>
@@ -189,7 +188,7 @@ export default function About() {
                   <ul className="space-y-1 text-gray-300">
                     <li className="flex items-start">
                       <span className="text-red-500 mr-3">▸</span>
-                      <span>Teaches Digital Systems to bachelor&apos;s students</span>
+                      <span>I teach Digital Systems to bachelor&apos;s students</span>
                     </li>
                   </ul>
                 </div>
