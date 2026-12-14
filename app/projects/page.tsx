@@ -4,6 +4,8 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 
+const basePath = '/portfolio';
+
 export default function Projects() {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const [selectedId, setSelectedId] = useState<string | null>(null);
@@ -291,7 +293,7 @@ export default function Projects() {
                       className="relative aspect-square cursor-pointer overflow-hidden border-2 border-red-900/40 hover:border-red-500"
                     >
                       <Image
-                        src={img}
+                        src={`${basePath}${img}`}
                         alt={`${project.title} image ${i + 1}`}
                         fill
                         sizes="(max-width: 768px) 25vw, 16vw"
@@ -333,7 +335,7 @@ export default function Projects() {
                       className="relative aspect-square cursor-pointer overflow-hidden border-2 border-red-900/40 hover:border-red-500"
                     >
                       <Image
-                        src={img}
+                        src={`${basePath}${img}`}
                         alt={`${ev.title} ${i + 1}`}
                         fill
                         sizes="(max-width: 768px) 25vw, 16vw"
@@ -361,7 +363,7 @@ export default function Projects() {
           <button onClick={prevImage} className="absolute left-6 text-4xl">‹</button>
 
           <Image
-            src={activeContent.images[selectedImage]}
+            src={`${basePath}${activeContent.images[selectedImage]}`}
             alt="Gallery image"
             width={1600}
             height={1000}
