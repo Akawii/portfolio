@@ -75,8 +75,8 @@ export default function About() {
             <div>
               <div>
                 <h3 className="text-red-500 text-sm tracking-widest mb-2">CURRENT ROLE</h3>
-                <p className="text-xl text-gray-300 font-bold">Software Engineer & Creator</p>
-                <p className="text-gray-500">Specializing in Creative Computing & AI</p>
+                <p className="text-xl text-gray-300 font-bold">Professor & Educator</p>
+                <p className="text-gray-500">Teaching Software Engineering, Creative Computing & AI</p>
               </div>
             </div>
             <div>
